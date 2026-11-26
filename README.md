@@ -1,4 +1,3 @@
-# Diabetes_Prediction_System_JAHIN
 # Diabetes Prediction System
 
 This project applies Machine Learning techniques to predict diabetes status using health-related and lifestyle information.
